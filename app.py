@@ -53,12 +53,15 @@ st.markdown(
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap');
 
-.block-container {{ padding-top: 2rem; padding-bottom: 3rem; max-width: 1480px; }}
+/* Leave room for Streamlit Cloud's top bar so it never covers the title */
+.block-container {{ padding-top: 4.25rem; padding-bottom: 3rem; max-width: 1480px; }}
+header[data-testid="stHeader"] {{ background: transparent; }}
 .stAppDeployButton {{ display: none; }}
 
 /* Header */
 .pd-title {{ font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; font-weight: 700;
-             font-size: 1.9rem; line-height: 1.1; color: #F4F2ED; margin: 0; }}
+             font-size: 1.9rem; line-height: 1.25; color: #F4F2ED; margin: 0;
+             padding-top: 0.1em; }}
 .pd-subtitle {{ color: #9A9FA5; font-size: 1rem; margin-top: 0.25rem; }}
 .pd-file {{ color: #9A9FA5; font-size: 0.95rem; text-align: right; overflow: hidden;
             text-overflow: ellipsis; white-space: nowrap; }}
